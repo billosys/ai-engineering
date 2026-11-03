@@ -27,6 +27,26 @@ but source fidelity and original navigation checks may remain unavailable.
 Identify missing conversion output before proceeding; no particular wrapper
 script is a prerequisite supplied by this skill.
 
+## Pilot The Reading Representation
+
+When converting a new source, test representative material before committing
+to a whole-book output dialect: opening matter, a real chapter, code and its
+annotations, tables, mathematical notation, and the index where present.
+Inspect both Markdown bytes and rendered meaning. A successful converter can
+still emit unreadable layout wrappers or syntax that a Markdown reader
+interprets differently.
+
+Record source-specific defects rather than silently correcting the author's
+content. Observed risks include Unicode whitespace inside emphasis delimiters,
+literal entity-looking text being decoded, and backslashes or brackets in link
+labels being consumed as Markdown syntax. Keep code text outside prose cleanup.
+Dimensioned images and sub/superscripts may be emitted as raw HTML; validate
+their attributes and semantics through an HTML-aware check rather than treating
+their absence from a Markdown-only AST as lost content. Layout-only terminal
+breaks can force simple tables into HTML; any normalization must preserve cell
+boundaries and text. These cases motivate a pilot, not universal replacement
+rules for every EPUB.
+
 ## First-Pass Inspection
 
 Before editing or choosing chapter boundaries:
@@ -91,6 +111,14 @@ available navigation targets, original resource IDs, and content. Record:
 - proposed output filename and local target, boundary evidence/status, and
   unresolved discrepancies.
 
+When the OPF spine's content resources already correspond to complete desired
+units, use those verified resource boundaries instead of rediscovering them
+with heading regexes. Reconcile the spine with NCX or EPUB navigation and actual
+body content; navigation may omit front matter. Record the source-to-converter
+resource/anchor mapping and check uniqueness. Some converters namespace IDs
+but leave resource-only links pointing at EPUB filenames, so validate both
+fragment links and links with no fragment after splitting.
+
 Mark the inline TOC's span separately and preserve it as front/navigation
 matter. Its repeated titles are not additional chapters. Duplicate headings
 in the body need distinct resource/anchor identities or hierarchy and order;
@@ -154,6 +182,15 @@ invalid fragments. If the desired chapter boundary falls inside a spanning
 container, retain the enclosing unit or monolith and report the limitation
 until a structure-aware transformation is scoped. Do not silently remove the
 container to make the split work.
+
+If readable Markdown requires layout cleanup, explicitly include it in the
+derived transformation scope. Preserve the unmodified conversion, use parsed
+containers rather than line deletion, and retain content, complete blocks,
+anchors and cross-file dependencies. A decorative cover wrapper can be
+represented differently only after its actual contents and asset identity
+are checked. Record converter-inserted duplicates separately from original
+source content. See the shared
+[readability normalization procedure](./08-structure-mapping-and-splitting.md#readability-normalization).
 
 Track footnotes, link definitions, and cross-section navigation dependencies.
 For references that cross new file boundaries, preserve the original locator

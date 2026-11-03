@@ -1,5 +1,20 @@
 # Document Extraction Version History
 
+### Version 1.5.0 - 2026-11-03
+
+Added guidance from preparing a real technical EPUB: pilot the reading dialect,
+use verified OPF resource boundaries and navigation where appropriate, and
+check resource-only links as well as fragments. Defined scoped, structure-aware
+readability normalization while preserving raw conversions, semantic content
+and source anchors.
+
+Separated source-to-converter checks from final Markdown serialization checks,
+including exact code preservation and HTML-aware validation of mathematical
+notation and dimensioned images. Recorded demonstrated Unicode emphasis,
+literal-entity, escaped-index-label and table-layout risks as source-specific
+inspection cases, not universal replacement rules. No source-specific helper,
+book content or executable converter is added to the distributed skill.
+
 ### Version 1.4.4 - 2026-09-11
 
 Added a citation-resource audit to the converted-Markdown preparation guide:

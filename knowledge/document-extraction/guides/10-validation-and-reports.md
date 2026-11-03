@@ -54,6 +54,25 @@ Failed checks should point to the affected output and a reproducible next
 inspection or repair. These are guidance-level checks, not a claim that an
 executable validator ships with this skill.
 
+## Check Conversion And Serialization Separately
+
+For structured inputs, distinguish source-to-converter preservation from
+converter-to-final-Markdown preservation. Reparse the actual emitted bodies
+with the declared dialect; inspect rendered HTML where that dialect carries
+semantics in raw tags. Formatting-only comparisons need explicit exclusions:
+table border widths are not cell content, and an HTML image's alt text may be
+invisible to a Markdown-only plain-text exporter. Check excluded properties
+separately rather than silently dropping them from verification.
+
+Where original code blocks are accessible, compare their count, order and
+exact text with both the converter and final parsed blocks. Include commands
+and printed output, without guessing language labels or executing source code
+as part of preparation. Check inline code, table cells, heading order and
+mathematical sub/superscripts as applicable. Scope prose whitespace
+normalization narrowly; never let it conceal changes to code indentation or
+mathematical notation. Full text/target checks and sampled visual inspection
+remain separate coverage claims.
+
 ## Caveat Records
 
 Give each caveat a stable ID, category, affected source/output spans or files,

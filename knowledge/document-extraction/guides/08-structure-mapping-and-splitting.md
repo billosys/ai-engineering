@@ -47,6 +47,25 @@ conventions or other boundaries explicitly. Check for unintended gaps,
 overlap, reordering, or duplication. Front/back matter belongs in that map,
 not in an unexamined remainder discarded after the last chapter.
 
+## Readability Normalization
+
+Preservation of an unmodified converter snapshot does not require exposing
+every publisher layout wrapper in the reading copy. When cleanup serves the
+requested output, name its scope before applying it. Traverse a parsed tree
+to unwrap verified layout-only containers; do not delete wrapper-looking lines
+from an unknown nested structure. Retain text order, headings, lists, tables,
+notes, code, semantic emphasis and sub/superscripts, media attributes and IDs.
+Map retained IDs to explicit output anchors when the chosen Markdown dialect
+cannot express the original attributes.
+
+Keep original attributes and representation in the preserved conversion and
+record normalizations, generated markup and any excluded converter-added
+content. Validate both the transformed structure and its serialized Markdown:
+AST preservation alone does not prove that Markdown syntax survives parsing.
+If a cleanup cannot preserve meaning or locators, leave that construct intact
+and report the limit. Source-specific fixes do not become blanket rules for
+unrelated sources.
+
 ## Names And Metadata
 
 Use stable order-plus-slug filenames appropriate to the accepted output layout.
