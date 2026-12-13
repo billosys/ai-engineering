@@ -17,6 +17,8 @@ Approved outcome, scope/non-goals, plan/design/ledger authority and exact sectio
 State whether this is implementation, investigation or evidence-only work.
 Name the user/downstream task, intended before/after result, integration destination
 and promised delivery state (candidate, integrated/accepted, or released).
+For nontrivial work, convey the design's organising idea, how this slice advances
+it, and the trade-offs behind the recommended approach.
 For Autonomous assignments, cite the Operator-approved role/model/provider,
 relevant selectable settings, approval scope and any bounded fallback policy. Missing
 model approval blocks dispatch; proposed or inherited defaults are not authorization.
@@ -132,8 +134,11 @@ default. Obtain Operator agreement before any investigation to settle the method
 For error-prone evidence representations, include a source-grounded example
 linking a claim to one atomic, applicable witness in the actual output schema.
 
-State which local mechanics CC may adapt and which deviations require the
-assigned reviewer or CDC/Operator before coding.
+State which approaches are recommended and may be improved within the contract.
+Invite CC to evaluate them independently and explain alternatives using source,
+constraints and relevant checks. Assess the result against the contract and
+evidence. Identify binding changes and their existing decision owners; obtain
+the required approval before coding.
 
 For investigation/evidence work, specify population, exact field paths and
 constructs, contextual witnesses, comparisons, output representation and

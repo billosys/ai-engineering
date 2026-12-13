@@ -7,7 +7,7 @@ description: |
   lookup task can be delegated without outsourcing design judgment.
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.0.1"
   hermes:
     tags: [ai-engineering, collaboration, subagents, delegation]
     category: meta-skills
@@ -20,8 +20,11 @@ explicit multi-agent coordination. It owns the boundary between lookup work,
 which can be delegated, and thinking/edit/review judgment, which stays in the
 main context outside explicitly authorized Autonomous Mode.
 
-CC implements; CDC coordinates design and, by default, review. CRC owns routine
-review and subsequent slice preparation in the Three-Contributor Workflow,
+CDC co-authors the design with the Operator and turns it into worked implementation
+guidance. CC independently evaluates that guidance, implements and may improve
+recommended approaches within the agreed contract using source, constraints and
+evidence. CDC also owns review by default. CRC owns routine review and subsequent
+slice preparation in the Three-Contributor Workflow,
 enabled explicitly by the Operator or selected by CDC within authorized
 Autonomous Mode. These are assigned contributor contexts, not
 permission to outsource judgment to lookup subagents. For canonical roles,
