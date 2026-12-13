@@ -1,5 +1,12 @@
 # Agent Coordination Version History
 
+## Version 2.0.1 - 2026-12-13
+
+Clarify the contributor summary: CDC actively co-authors design and supplies
+worked implementation guidance; CC independently evaluates and may improve
+recommended approaches within the agreed contract. Preserve workflow selection,
+review ownership and the ordinary lookup boundary.
+
 ## Version 2.0.0 - 2026-10-19
 
 Require Operator-approved role/model/relevant settings before Autonomous dispatch, with scoped approval and substitution handling. Default to one implementer and independent reviewer, justify extra contexts, and make stable worktree ownership and attributable returns explicit. Ordinary lookup boundaries and independent repair review remain intact.

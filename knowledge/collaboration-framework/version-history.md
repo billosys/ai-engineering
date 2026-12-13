@@ -1,5 +1,12 @@
 # Collaboration Framework Version History
 
+## Version 3.2.0 - 2026-12-13
+
+Make CDC's active design authorship and CC's independent engineering judgment
+visible together at the composer entrypoint. Carry design intent, trade-offs and
+worked recommendations into assignments while preserving evidence-grounded
+improvements within the approved contract and existing decision/review gates.
+
 ## Version 3.1.0 - 2026-10-29
 
 Route change-focused reviews to the new code-review component, including

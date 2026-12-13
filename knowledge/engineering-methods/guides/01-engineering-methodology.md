@@ -36,13 +36,17 @@ One-Contributor, Two-Contributor, and Three-Contributor Workflows below.
 **CC: Code Contributor.** The code writer. CC originally meant "Claude Code"
 or "Codex CLI" and was previously backronymed as "CLI Contributor".
 CC owns the implementation attempt, self-review, tests, and evidence-backed
-closure claims. Its work is
+closure claims. CC exercises independent engineering judgment: evaluate recommended
+approaches against source, constraints and evidence, and improve them within the
+approved contract when justified. Its work is
 proposed-done until independently verified by the assigned reviewer, and it
 remains subject to review, refinement, rejection, or re-slicing.
 
 **CDC: Coordinating Design Contributor.** The co-architect and co-planner,
 peer to the Operator. CDC originally meant "Claude Desktop Cowork" or
 "Codex Desktop Contributor"; the former backronym used "Coordinating/Design".
+CDC actively develops the design with the Operator and carries its organising
+idea, trade-offs and worked implementation recommendations into assignments.
 CDC owns architecture, research framing, project/arc planning, first-slice
 preparation, difficult investigations, and substantial replanning with the
 Operator. In the default Two-Contributor Workflow, CDC also owns subsequent

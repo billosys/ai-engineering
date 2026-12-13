@@ -18,7 +18,7 @@ description: |
   Does NOT load domain/tooling skills — load them separately.
 license: MIT
 metadata:
-  version: "3.1.0"
+  version: "3.2.0"
   hermes:
     tags: [ai-engineering, collaboration, methodology, sdlc, code-audit, test-coverage]
     category: meta-skills
@@ -75,6 +75,12 @@ That section is the source of truth for the **CC**, **CDC**, **CRC**, and **Oper
 role terms. Use it for the canonical role definitions and historical
 backronyms; this skill only routes to it and preserves the separation between
 collaborative planning/review authority and implementation execution.
+
+CDC actively co-designs with the Operator and carries design intent, trade-offs
+and worked recommendations into assignments. CC independently evaluates those
+recommendations and may improve the approach within the agreed contract, using
+source, constraints and evidence. Changes to binding decisions follow the existing
+approval rules.
 
 Use the **Two-Contributor Workflow** (CDC + CC) by default. Only explicit
 Operator selection enables the **Three-Contributor Workflow** (CDC + CRC + CC),

@@ -32,9 +32,11 @@ is issued. CDC resolves those decisions with the Operator. Do not turn an
 unresolved design question into an implementation instruction.
 
 CC retains implementation skill and the duty to challenge a mistaken design.
-It may choose local mechanics inside the stated contract, discover mismatches,
-and propose improvements. It must not silently select public API behavior,
-failure semantics, lifecycle, compatibility or acceptance policy left open by
+It independently evaluates recommendations and may improve even a sound approach
+when source, constraints or verification evidence justify an alternative within
+the stated contract. Explain the grounds for that choice on return. CC may also
+choose local mechanics and discover mismatches. It must not silently select public
+API behavior, failure semantics, lifecycle, compatibility or acceptance policy left open by
 the author. Label each consequential decision:
 
 - **Binding:** approved behavior or constraint, with rationale and authority.
@@ -152,6 +154,10 @@ Neither an exception nor a refresh authorizes unrelated input changes.
 
 ## 4. Provide a concrete implementation recipe
 
+For nontrivial work, convey the design's organising idea, why this slice advances
+it, and the trade-offs behind the recommended approach. Connect representative
+code or pseudocode to that intent where the implementation shape matters.
+
 Write ordered, file-and-symbol-level steps. Each substantive step connects:
 existing code → intended change → rationale → observable result. Include the
 construction and wiring sites, not only the attractive new type or algorithm.
@@ -167,7 +173,9 @@ Give CC a coherent recommended implementation, not a menu of consequential
 choices to select after starting. It is useful to mention rejected approaches
 and the evidence that would justify reopening them. Proposed alternatives that
 change a binding contract must be reviewed before implementation, not merely
-disclosed after the fact in a completion report.
+disclosed after the fact in a completion report. Assess a contract-preserving
+alternative against its rationale and relevant evidence, rather than resemblance
+to the author's sketch.
 
 Keep the detail proportionate to the slice's risk and novelty. A list of
 allowlisted files is not a file-level implementation plan. A complete ledger

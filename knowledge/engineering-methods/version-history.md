@@ -1,5 +1,13 @@
 # Engineering Methods Version History
 
+## Version 2.0.1 - 2026-12-13
+
+Clarify CDC's active design authorship and CC's freedom to improve a recommended
+approach within the approved contract, including a sound recommendation. Add a
+compact design-intent cue to prompt authoring and its existing template; assess
+alternatives by rationale and relevant evidence. Preserve proportional examples,
+binding decision authority, CRC scope and independent review.
+
 ## Version 2.0.0 - 2026-10-19
 
 Require explicit Operator role/provider/model/relevant-settings selection before Autonomous role work, with held unavailable choices and approval-scoped substitutions. Define compact complete-backed preflight, stable ownership, justified extra contexts and automatic pipeline authority. Preserve independent acceptance, ledgers and existing records.
