@@ -3,11 +3,11 @@ name: software-design
 description: >-
   Use when designing or refactoring software. Decide on function extraction,
   complexity, responsibilities, names, descriptions, docstrings and tests,
-  identity, equality, units and valid models, or whether duplicated rules
-  warrant a shared generalisation. Compare competing policies.
+  identity, equality, units and valid models, shared rules, architecture
+  choices and boundaries. Compare competing policies and caller promises.
 license: MIT
 metadata:
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Software design
@@ -47,5 +47,13 @@ Read [Finding shared rules](./guides/06-finding-shared-rules.md) when a policy
 change may affect differently named code, or similar implementations may
 express separate rules. Trace the effects and owners before choosing what to
 share.
+
+Read [Choosing a shape](./guides/07-choosing-a-shape.md) when comparing
+local decisions with durable intake and delayed work. Which promise must
+the caller receive, and what evidence would change the choice?
+
+Read [Boundaries and knowledge](./guides/08-boundaries-and-knowledge.md) when
+a module exposes policy or storage details. Who owns the decision, and which
+knowledge must callers retain?
 
 [Version history](./version-history.md)

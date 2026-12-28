@@ -146,6 +146,8 @@ CF_FILES := \
 	knowledge/software-design/guides/04-identity-and-equivalence.md \
 	knowledge/software-design/guides/05-units-and-valid-models.md \
 	knowledge/software-design/guides/06-finding-shared-rules.md \
+	knowledge/software-design/guides/07-choosing-a-shape.md \
+	knowledge/software-design/guides/08-boundaries-and-knowledge.md \
 	knowledge/agent-coordination/SKILL.md \
 	knowledge/agent-coordination/version-history.md \
 	knowledge/code-auditing/SKILL.md \

@@ -1,5 +1,10 @@
 # Software design version history
 
+## Version 0.7.0 - 2026-12-28
+
+Add worked choices for local admission versus durable intake and for
+policy ownership, dependency direction and boundary tests.
+
 ## Version 0.6.0 - 2026-12-28
 
 Add a worked shared-rule discovery lesson on admission, bounded arithmetic,

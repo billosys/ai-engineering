@@ -36,6 +36,8 @@ This guide is the focused route table for the collaboration-framework component 
 | [Identity and equivalence](../../software-design/guides/04-identity-and-equivalence.md) | Software design | When equal values, repeated events or ordering may require different keys and policies. |
 | [Units and valid models](../../software-design/guides/05-units-and-valid-models.md) | Software design | When unit conversion, precision or field combinations affect validity. |
 | [Finding shared rules](../../software-design/guides/06-finding-shared-rules.md) | Software design | When differently named code may implement one rule or similar code may serve separate policies. |
+| [Choosing a shape](../../software-design/guides/07-choosing-a-shape.md) | Software design | When system shapes promise different outcomes under constraints. |
+| [Boundaries and knowledge](../../software-design/guides/08-boundaries-and-knowledge.md) | Software design | When policy ownership or source dependencies cross a module boundary. |
 | [Review Method](../../code-review/guides/01-review-method.md) | Code review / change assessment | When reviewing proposed changes at all applicable scales and tracing system effects with source-grounded evidence. |
 | [GitHub Reviews And Inline Comments](../../code-review/guides/02-github-reviews.md) | Code review / GitHub | When preparing or publishing revision-pinned reviews and Files changed inline comments, with explicit authority and verified results. |
 | [`../../code-auditing/guides/01-audit-scope-and-map.md`](../../code-auditing/guides/01-audit-scope-and-map.md) | Code audit / scope | When commissioning a diagnosis-only audit, detecting languages/tools, loading domain skills, and building the audit map. |

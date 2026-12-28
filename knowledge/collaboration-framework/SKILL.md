@@ -18,7 +18,7 @@ description: |
   Does NOT load domain/tooling skills — load them separately.
 license: MIT
 metadata:
-  version: "3.8.0"
+  version: "3.9.0"
   hermes:
     tags: [ai-engineering, collaboration, methodology, sdlc, code-audit, test-coverage]
     category: meta-skills
@@ -232,6 +232,10 @@ For unit conversions, precision loss or invalid combinations of fields, read
 to trace the boundary and the invariant it establishes. For differently named
 implementations or competing policies, read [Finding shared rules](../software-design/guides/06-finding-shared-rules.md)
 to trace effects and ownership before sharing a decision.
+For competing system shapes, read [Choosing a shape](../software-design/guides/07-choosing-a-shape.md)
+to compare promises and constraints. For policy ownership and dependency
+direction, read [Boundaries and knowledge](../software-design/guides/08-boundaries-and-knowledge.md)
+to separate runtime calls from source knowledge.
 
 ## When to load scientific-methods
 
@@ -522,6 +526,8 @@ work demands:
 | [Identity and equivalence](../software-design/guides/04-identity-and-equivalence.md) | Software design | When equal values, repeated events or ordering may require different keys and policies. |
 | [Units and valid models](../software-design/guides/05-units-and-valid-models.md) | Software design | When unit conversion, precision or field combinations affect validity. |
 | [Finding shared rules](../software-design/guides/06-finding-shared-rules.md) | Software design | When differently named code may implement one rule or similar code may serve separate policies. |
+| [Choosing a shape](../software-design/guides/07-choosing-a-shape.md) | Software design | When system shapes promise different outcomes under constraints. |
+| [Boundaries and knowledge](../software-design/guides/08-boundaries-and-knowledge.md) | Software design | When policy ownership or source dependencies cross a module boundary. |
 | [Review Method](../code-review/guides/01-review-method.md) | Code review / change assessment | When reviewing a proposed change across functions, modules, libraries, and whole-system effects with real verification evidence. |
 | [GitHub Reviews And Inline Comments](../code-review/guides/02-github-reviews.md) | Code review / GitHub | When preparing revision-pinned GitHub reviews, Files changed inline comments, readable summaries, and authorized publication with read-back verification. |
 | [`guides/01-audit-scope-and-map.md`](../code-auditing/guides/01-audit-scope-and-map.md) | Code audit / scope | When commissioning a diagnosis-only code audit, detecting languages/tools, loading domain skills, and building the audit map. |

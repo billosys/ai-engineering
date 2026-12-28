@@ -1,5 +1,10 @@
 # Collaboration Framework Version History
 
+## Version 3.9.0 - 2026-12-28
+
+Route architecture choices and boundary ownership through both composer
+tables and focused guidance. Include the lessons in the framework bundle.
+
 ## Version 3.8.0 - 2026-12-28
 
 Route shared-rule discovery through both composer tables and the focused
