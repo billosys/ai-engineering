@@ -31,18 +31,28 @@ boundary, test and system checks. Record the specialist questions left open.
 
 Map packages, executables, modules, tests and cross-language contracts.
 Separately map concepts, their owners, aliases, representations and consumers.
-For each pass select the applicable concerns and exact design and domain
-passages. Read those passages before examining the pass. Follow the actual
-skill entrypoints and anti-pattern routes. If a sibling is absent, look for a
-resolvable source checkout or framework copy. If none is available, obtain the
-guidance or disclose the uncovered work before claiming guidance-grounded
-completeness. Required assignment reads remain binding.
 
-Use [concept discovery](./06-concepts-and-duplication.md),
-[local design and tests](./07-complexity-contracts-and-tests.md) and
-[runtime checks](./08-runtime-and-boundary-checks.md) as needed. Use
-[scale coverage](./03-scale-aware-auditing.md) for a full audit. A small local
-diagnosis can stay local and need not produce repository-wide reports.
+For a full audit read [scales](./03-scale-aware-auditing.md),
+[concept discovery](./06-concepts-and-duplication.md) and
+[local design and tests](./07-complexity-contracts-and-tests.md). Scan every
+heading in [runtime checks](./08-runtime-and-boundary-checks.md) for
+applicability before deep passes. Examine scattered decisions and tangled
+functions even without a reported anomaly. A local question can use only its
+relevant passages without producing repository-wide reports.
+
+Choose a consequential effect, such as restoring state, and trace backwards to
+suppliers and forwards to consumers. Select alternate entrypoints and failure
+boundaries from the map. For each pass identify applicable concerns and exact
+design, domain idiom/anti-pattern and testing passages. Read the selected
+runtime concern section and those passages before examining that pass. Carry each applicable required specialist hunt to a
+bounded pass or record its remaining work. Follow the actual skill entrypoints
+and assignment requirements. Progressive selection does not waive required
+reads. Reopen applicability when a new boundary or concern appears.
+
+If a sibling is absent, look for a resolvable source checkout or framework
+copy. If none is available, obtain the guidance or disclose uncovered work
+before claiming guidance-grounded completeness. Unsupported languages still
+receive common checks. Record the specialist questions left open.
 
 ## Record and resume
 
@@ -51,7 +61,12 @@ Keep source, concept and concern coverage separately. The
 every combination. Record pinned scope, inspected bounds, exact guidance read,
 alias paths, decisions, evidence, exclusions and next action. Split large work
 into named passes. A pass can cover several concepts and a concept can cross
-several passes.
+several passes. Mark checked only with inspected bounds and evidence, absent
+only with the reason the concern cannot apply, and unknown when evidence is
+missing. Name the remaining question, next source or location, guidance and
+owner/action. Stop a bounded pass when its promised questions have evidence
+or named gaps. Full completion reconciles all applicable source, concepts
+and concerns. A sample, file count or Cartesian table cannot establish it.
 
 On resume recheck revision and local changes, reopen affected evidence and
 reload the precise selected passages. If the scheduler alias remains untraced,
@@ -62,7 +77,8 @@ remain visible and an incomplete audit is labelled incomplete.
 For a full audit write `workbench/<DATE>-audit-index.md`,
 `workbench/<DATE>-audit-results-<slug>.md` per audited language and
 `workbench/<DATE>-audit-modernization-synthesis.md`. Use the captured date and
-language or tool slug. The index links reports, maps boundaries and coverage,
+language or tool slug. For an unsupported language use a stable
+project/dialect-derived slug instead of a nonexistent skill name. The index links reports, maps boundaries and coverage,
 lists detected languages and specialist gaps, records architecture sources and
 counts findings by severity. See [report shape](./02-findings-and-severity.md).
 

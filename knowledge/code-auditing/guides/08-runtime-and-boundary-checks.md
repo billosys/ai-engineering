@@ -17,6 +17,16 @@ contract and whether the caller has another way to observe failure. An API
 that promises persistence needs a different outcome. Consider a typed failure
 or explicit partial result. Compare [Names](../../software-design/guides/03-names-as-promises.md).
 
+A catch that logs and continues can make a failed write look successful.
+Follow the returned status to a caller that retries or displays success.
+A best-effort logging failure may be harmless if the promised write succeeds.
+Inspect caller-reachable panic, throw and non-null assertions against actual
+inputs. A proven internal invariant can justify a fail-fast path. Search
+catch-all branches over variants and add a hypothetical new variant to the
+trace. A default can suppress exhaustiveness checks, while an intentionally
+forward-compatible unknown variant may be required. Check what reaches the
+consumer before recommending explicit cases.
+
 ## Resource lifetime
 
 A handle acquired before an early return may leak. Follow ownership through
@@ -86,6 +96,17 @@ test selection, build flags, CI and packaged entrypoints. Does the shipped
 path run under the supported configuration? An isolated unit test can prove a
 local rule while integration is checked elsewhere. Locate that check before
 calling the suite incomplete. Consider a targeted integration witness.
+An assertion accepting a range may miss a wrong exact count. Derive the
+expected count from the contract and choose input that makes the wrong value
+fall inside the accepted range. A range remains appropriate for a genuinely
+variable outcome. Follow the actual observation point before tightening it.
+
+Compare error, log, configuration, serialization and dependency direction
+across units implementing one concept. Trace both paths to their callers and
+ask which divergence changes recovery or interoperability. Separate
+presentation and protocol formats may be intentional. Check the consumer
+contract before consolidating them.
+
 Compare release and workspace members for incompatible schemas, toolchains,
 dependency policies and missing gates. Record the actual selected population
 and any unavailable checks.

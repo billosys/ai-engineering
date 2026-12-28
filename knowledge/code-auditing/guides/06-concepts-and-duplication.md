@@ -18,8 +18,36 @@ can explain a migration, but a shared edit alone does not prove shared policy.
 Compare textual copies, similar control flow and different implementations of
 the same promised decision. Ask what must change together and why. A parser
 and a restore path may both validate identity yet own different failures.
-A test may repeat a production predicate to provide an independent oracle.
-Inspect the expected values and the reason for the repetition before removing it.
+A separately derived expectation may resemble production code. Calling or
+copying the production predicate does not establish an independent oracle.
+Inspect the derivation before removing an apparently repeated test.
+
+## Compare a differently named rule
+
+A temporary-upload sweeper tests `deadline <= now`. A storage worker tests
+`age >= retention` before deleting the same upload. Search the delete sink
+and follow each caller backwards through `deadline = created + retention`
+and `age = now - created`. Assume integer seconds, one snapshot, nonnegative
+age and arithmetic wide enough for the sum and difference. At created 100,
+retention 30, now 129, deadline 130 is not due and age 29 is below 30.
+At now 130 both are due. The expressions describe the same decision under
+those assumptions. Agreement alone does not establish the same policy.
+
+Now follow the retention supplier and legal-hold check. If the sweeper reads
+the current retention and hold while the worker uses a cached default and
+never checks hold, an upload on hold can be deleted. Trace both writes to
+the same object identity and verify the policy snapshot at deletion. A
+single owner for expiry and hold can remove the competing decision. A
+shared `expired(age, retention)` helper still lets callers choose stale
+retention or omit hold. Withdraw the finding if the worker cannot delete,
+or an authoritative delete boundary enforces hold for both paths.
+
+An archive view may show age and the original retention for historical
+reporting. Its different policy is legitimate when it never authorises
+deletion. Trace consumers and change reasons before sharing. Textual copies,
+similar control flow and semantically equivalent rules are distinct leads.
+Repeated representation, validation, policy, tests and architectural
+knowledge each need their own owner and consequence.
 
 ## Decide what to share
 

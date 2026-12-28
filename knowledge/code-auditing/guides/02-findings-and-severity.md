@@ -3,7 +3,7 @@
 Use one report per audited language and link it from the index. Summarise what
 is solid, the dominant evidenced risks and the architecture context used or
 missing. Include the source map, scale and concern coverage, findings by
-category, coherence observations, cross-cutting links and bounded negative
+applicable category, highest severity first, coherence observations, cross-cutting links and bounded negative
 evidence. See [scope](./01-audit-scope-and-map.md) for output paths.
 
 ## Decide what the evidence supports
@@ -20,6 +20,8 @@ plausible alternative. State the check that could disprove the finding and a
 concrete repair direction. For architectural findings cite the defining boundary
 and representative sites. Assign one root ID where a cause crosses languages.
 File it with the root cause and cross-reference it from other reports.
+The index links each language report, its severity counts and root IDs.
+Link the concrete witness and its limits from each finding.
 
 Use Blocker for a shipped bug, unsoundness, data loss, security exposure or
 unrecoverable failure. High denotes realistic correctness risk. Medium covers

@@ -1,7 +1,7 @@
 ---
 name: code-auditing
 description: >-
-  Diagnose code quality across concepts, languages and scales. Trace effects
+  Audit code quality across concepts, languages and scales. Trace effects
   and dispersed policies, test competing explanations, record bounded coverage
   and actionable findings, and hand accepted diagnosis to separately authorised
   hardening work.

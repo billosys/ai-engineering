@@ -14,10 +14,27 @@ and report the consumed count on failure. The outer reader can rely on that
 promise and test it through its public result and stream position. A helper
 for each byte read merely scatters the framing invariant. Keep a bounded
 reader whole when its cursor, count and error exits are clearer together.
-Read [Function decomposition](../../software-design/guides/01-function-decomposition.md)
-for the before and after and its keep-inline countercase. Use
-[Complexity](../../software-design/guides/02-complexity-and-responsibility.md)
-when flags or mixed responsibilities obscure the effects.
+Use a symbol outline or branch search to locate long or deeply nested
+functions. Inspect the actual block boundaries and callers. Label each block
+by its job and note the state a reader must hold across it. Where validation,
+storage and response formatting alternate, follow the failure path through
+each effect. Ask whether a single-purpose name lets the caller read at one
+level, and which state would still cross the interface. Length and nesting
+only select leads. A cohesive reader can remain clear at considerable length.
+
+Read [Complexity](../../software-design/guides/02-complexity-and-responsibility.md)
+under “Let a longer reader stay whole” for the decoder and framing boundary.
+
+For a separate one-use selection, search a renderer's loop for visibility
+checks and follow its continuation. A contiguous slice can keep
+`end = min(start + size, count)` beside the slice. When hidden records
+intervene, a private selection operation can return visible records and the
+first eligible index not returned. With visible R2, R4 and R6, size 2 at 2
+returns R2/R4 and continuation 6. Without R6 it returns no continuation.
+Check rendered records and continuation through the sole renderer. A helper
+that only computes the end adds little. Read
+[Function decomposition](../../software-design/guides/01-function-decomposition.md)
+under “Try the decision away from music” for the before and after.
 
 ## Compare promises with observations
 
