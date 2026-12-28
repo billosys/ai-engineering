@@ -21,8 +21,9 @@ It validates the request, checks the policy and records the result and effect
 together. Assume one active sequential owner and an atomic registry transaction
 for the decision and its effect. Repeated IDs with the same contents return the
 recorded result, and conflicting contents are rejected. A lost reply can leave
-the caller uncertain. It can ask about the same ID. The Arc02 check followed
-by a later write alone cannot protect against concurrent writers.
+the caller uncertain. It can ask about the same ID. The snapshot check in
+[Finding shared rules](./06-finding-shared-rules.md) followed by a later write
+alone cannot protect against concurrent writers.
 
 Accepted means the load was recorded. Full and invalid requests create no
 load. An unknown outcome requires follow-up with the same ID and contents.

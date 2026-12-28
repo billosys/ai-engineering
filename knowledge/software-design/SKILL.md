@@ -7,7 +7,7 @@ description: >-
   choices and boundaries. Compare competing policies and caller promises.
 license: MIT
 metadata:
-  version: "0.7.0"
+  version: "0.7.1"
 ---
 
 # Software design

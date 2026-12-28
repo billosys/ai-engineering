@@ -1,5 +1,10 @@
 # Software design version history
 
+## Version 0.7.1 - 2026-12-28
+
+Clarify the local worker alternative during WAN outages and link the
+concurrency caveat to the shared-rule lesson.
+
 ## Version 0.7.0 - 2026-12-28
 
 Add worked choices for local admission versus durable intake and for

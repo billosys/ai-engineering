@@ -48,9 +48,14 @@ as well as the normal rate.
 decision. A remote split introduces communication failures and interfaces
 whose state and ownership both sides must understand. Separate deployment can
 earn that cost when a worker needs independent scaling and its delayed result
-is useful. During the original outage, a remote-only decision cannot serve the
-gate. Moving the queue locally preserves intake, and still leaves the gate
-without a decision.
+is useful. During the original outage, a worker reachable only across the WAN
+cannot decide for the gate. A local queue and
+local worker can preserve intake and may also deliver a timely decision.
+Measure the whole path against the same 250 ms deadline at 40 requests per
+second. Queueing, worker scheduling and handoff add costs, along with backlog
+and recovery work. A local worker can serialise ownership and absorb bursts.
+Its decision latency and operating cost can justify it if it meets the gate's
+promise. The receipt alone still establishes only durable intake.
 
 ## Try the distinction before committing
 
