@@ -1,5 +1,10 @@
 # Software design version history
 
+## Version 0.4.0 - 2026-12-28
+
+Add a worked identity and equivalence lesson covering occurrence conflicts,
+producer namespaces, attempt counts, order and ownership.
+
 ## Version 0.3.0 - 2026-12-28
 
 Add a worked contract-drift lesson on stable order, duplicate winners, caller

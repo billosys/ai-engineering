@@ -1,5 +1,10 @@
 # Collaboration Framework Version History
 
+## Version 3.6.0 - 2026-12-28
+
+Route identity and equivalence questions through both composer tables and
+the focused load guidance. Include the lesson in the framework package.
+
 ## Version 3.5.0 - 2026-12-28
 
 Route contract-drift questions to the new names lesson in both composer

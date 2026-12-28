@@ -1,17 +1,17 @@
 ---
 name: software-design
 description: >-
-  Use when designing or refactoring software and deciding whether a block
-  should become a function, especially when it has only one caller. Compare
-  the caller's understanding, the helper's contract and observable effects.
-  Evaluate interacting flags, local state and responsibilities when judging complexity.
-  Trace stale names, docstrings and tests against behaviour and caller contracts.
+  Use when designing or refactoring software. Decide when to extract a
+  function, manage complexity and responsibility, check names against caller
+  contracts, descriptions and tests, or model identity and equivalence across consumers.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Software design
+
+## Which decision are you facing?
 
 When considering extraction, ask what the caller can safely forget after
 naming the block, and what it must still know to call it correctly.
@@ -30,5 +30,9 @@ Read [Names as promises](./guides/03-names-as-promises.md) when names,
 descriptions, tests or callers may have drifted from a function's behaviour.
 Trace the approved contract and observable effects before deciding what to
 repair.
+
+Read [Identity and equivalence](./guides/04-identity-and-equivalence.md) when
+equal values, repeated events or ordering suggest a shared model. Trace the
+caller’s observation and ownership before choosing a key or abstraction.
 
 [Version history](./version-history.md)
