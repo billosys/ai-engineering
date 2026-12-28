@@ -144,6 +144,7 @@ CF_FILES := \
 	knowledge/software-design/guides/02-complexity-and-responsibility.md \
 	knowledge/software-design/guides/03-names-as-promises.md \
 	knowledge/software-design/guides/04-identity-and-equivalence.md \
+	knowledge/software-design/guides/05-units-and-valid-models.md \
 	knowledge/agent-coordination/SKILL.md \
 	knowledge/agent-coordination/version-history.md \
 	knowledge/code-auditing/SKILL.md \

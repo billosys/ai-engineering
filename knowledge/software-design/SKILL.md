@@ -3,10 +3,11 @@ name: software-design
 description: >-
   Use when designing or refactoring software. Decide when to extract a
   function, manage complexity and responsibility, check names against caller
-  contracts, descriptions and tests, or model identity and equivalence across consumers.
+  contracts, descriptions, docstrings and tests, or model identity, equivalence,
+  units and valid values across consumers.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Software design
@@ -34,5 +35,10 @@ repair.
 Read [Identity and equivalence](./guides/04-identity-and-equivalence.md) when
 equal values, repeated events or ordering suggest a shared model. Trace the
 caller’s observation and ownership before choosing a key or abstraction.
+
+Read [Units and valid models](./guides/05-units-and-valid-models.md) when
+numbers cross unit boundaries, precision can be lost, or individually valid
+fields may form an invalid combination. Trace conversion and confirmation
+before choosing a representation.
 
 [Version history](./version-history.md)

@@ -1,5 +1,10 @@
 # Software design version history
 
+## Version 0.5.0 - 2026-12-28
+
+Add a worked units and valid-models lesson on bounded durations, precision
+loss, storage and ordered windows, including partial editing state.
+
 ## Version 0.4.0 - 2026-12-28
 
 Add a worked identity and equivalence lesson covering occurrence conflicts,

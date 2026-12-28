@@ -18,7 +18,7 @@ description: |
   Does NOT load domain/tooling skills — load them separately.
 license: MIT
 metadata:
-  version: "3.6.0"
+  version: "3.7.0"
   hermes:
     tags: [ai-engineering, collaboration, methodology, sdlc, code-audit, test-coverage]
     category: meta-skills
@@ -227,6 +227,9 @@ contract drift through tests and callers. A design question alone does not
 require a code audit. For repeated events, equal values or ordering decisions,
 read [Identity and equivalence](../software-design/guides/04-identity-and-equivalence.md)
 to trace the caller’s observation and its owner.
+For unit conversions, precision loss or invalid combinations of fields, read
+[Units and valid models](../software-design/guides/05-units-and-valid-models.md)
+to trace the boundary and the invariant it establishes.
 
 ## When to load scientific-methods
 
@@ -515,6 +518,7 @@ work demands:
 | [Complexity and responsibility](../software-design/guides/02-complexity-and-responsibility.md) | Software design | When interacting flags, branches or local state obscure effects and responsibilities. |
 | [Names as promises](../software-design/guides/03-names-as-promises.md) | Software design | When behaviour, descriptions, tests and callers may disagree about a function's contract. |
 | [Identity and equivalence](../software-design/guides/04-identity-and-equivalence.md) | Software design | When equal values, repeated events or ordering may require different keys and policies. |
+| [Units and valid models](../software-design/guides/05-units-and-valid-models.md) | Software design | When unit conversion, precision or field combinations affect validity. |
 | [Review Method](../code-review/guides/01-review-method.md) | Code review / change assessment | When reviewing a proposed change across functions, modules, libraries, and whole-system effects with real verification evidence. |
 | [GitHub Reviews And Inline Comments](../code-review/guides/02-github-reviews.md) | Code review / GitHub | When preparing revision-pinned GitHub reviews, Files changed inline comments, readable summaries, and authorized publication with read-back verification. |
 | [`guides/01-audit-scope-and-map.md`](../code-auditing/guides/01-audit-scope-and-map.md) | Code audit / scope | When commissioning a diagnosis-only code audit, detecting languages/tools, loading domain skills, and building the audit map. |
