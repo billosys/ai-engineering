@@ -1,5 +1,11 @@
 # Software design version history
 
+## Version 0.2.0 - 2026-12-28
+
+Add a worked publishing contract and bounded reader to explain interacting
+flags, partial success and cohesive local state. Compare extraction with
+keeping decisions together.
+
 ## Version 0.1.0 - 2026-12-28
 
 Introduce the function decomposition lesson. Compare a private single-use

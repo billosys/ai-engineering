@@ -51,8 +51,9 @@ The repository currently includes:
   reconciliation, relationships, competency questions, and memory-admission
   decisions;
 - the [`software-design`](./knowledge/software-design/SKILL.md) skill for
-  function decomposition and truthful helper contracts, available standalone
-  and in the collaboration framework;
+  function decomposition, complexity and responsibility, including truthful
+  helper contracts and interacting effects, available standalone and in the
+  collaboration framework;
 - the [`code-review`](./knowledge/code-review/SKILL.md) framework/operational
   skill for reviewing proposed changes across all scales and system effects,
   with a dedicated GitHub review and inline-comment chapter;

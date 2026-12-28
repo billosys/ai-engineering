@@ -1,5 +1,11 @@
 # Collaboration Framework Version History
 
+## Version 3.4.0 - 2026-12-28
+
+Route function complexity and responsibility questions to the new
+software-design lesson. Include the guide in the framework bundle and
+preserve the decomposition, review and audit routes.
+
 ## Version 3.3.0 - 2026-12-28
 
 Route everyday function design and refactoring to the new software-design
