@@ -38,6 +38,9 @@ This guide is the focused route table for the collaboration-framework component 
 | [Finding shared rules](../../software-design/guides/06-finding-shared-rules.md) | Software design | When differently named code may implement one rule or similar code may serve separate policies. |
 | [Choosing a shape](../../software-design/guides/07-choosing-a-shape.md) | Software design | When system shapes promise different outcomes under constraints. |
 | [Boundaries and knowledge](../../software-design/guides/08-boundaries-and-knowledge.md) | Software design | When policy ownership or source dependencies cross a module boundary. |
+| [Atomic admission](../../software-design/guides/09-atomic-admission.md) | Software design | When concurrent requests or retries threaten state and identity. |
+| [Delivery and recovery](../../software-design/guides/10-delivery-and-recovery.md) | Software design | When durable work owes an external effect. |
+| [Evolving under overlap](../../software-design/guides/11-evolving-under-overlap.md) | Software design | When old and new versions share changing data. |
 | [Review Method](../../code-review/guides/01-review-method.md) | Code review / change assessment | When reviewing proposed changes at all applicable scales and tracing system effects with source-grounded evidence. |
 | [GitHub Reviews And Inline Comments](../../code-review/guides/02-github-reviews.md) | Code review / GitHub | When preparing or publishing revision-pinned reviews and Files changed inline comments, with explicit authority and verified results. |
 | [`../../code-auditing/guides/01-audit-scope-and-map.md`](../../code-auditing/guides/01-audit-scope-and-map.md) | Code audit / scope | When commissioning a diagnosis-only audit, detecting languages/tools, loading domain skills, and building the audit map. |

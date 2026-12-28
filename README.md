@@ -53,7 +53,7 @@ The repository currently includes:
 - the [`software-design`](./knowledge/software-design/SKILL.md) skill for
   function decomposition, complexity and responsibility, including truthful
   helper contracts, interacting effects, names as promises, identity and
-  equivalence, units and valid models, finding shared or competing rules, architecture choices and boundaries,
+  equivalence, units and valid models, shared rules, architecture, boundaries, atomic admission, delivery recovery and mixed-version evolution,
   available standalone and in the
   collaboration framework;
 - the [`code-review`](./knowledge/code-review/SKILL.md) framework/operational

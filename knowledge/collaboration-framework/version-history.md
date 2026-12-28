@@ -1,5 +1,10 @@
 # Collaboration Framework Version History
 
+## Version 3.10.0 - 2026-12-28
+
+Route atomic admission, delivery recovery and overlapping-version evolution
+through the composer and focused table, including the lessons in the bundle.
+
 ## Version 3.9.0 - 2026-12-28
 
 Route architecture choices and boundary ownership through both composer

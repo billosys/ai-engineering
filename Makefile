@@ -148,6 +148,9 @@ CF_FILES := \
 	knowledge/software-design/guides/06-finding-shared-rules.md \
 	knowledge/software-design/guides/07-choosing-a-shape.md \
 	knowledge/software-design/guides/08-boundaries-and-knowledge.md \
+	knowledge/software-design/guides/09-atomic-admission.md \
+	knowledge/software-design/guides/10-delivery-and-recovery.md \
+	knowledge/software-design/guides/11-evolving-under-overlap.md \
 	knowledge/agent-coordination/SKILL.md \
 	knowledge/agent-coordination/version-history.md \
 	knowledge/code-auditing/SKILL.md \

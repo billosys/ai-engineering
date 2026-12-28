@@ -4,10 +4,11 @@ description: >-
   Use when designing or refactoring software. Decide on function extraction,
   complexity, responsibilities, names, descriptions, docstrings and tests,
   identity, equality, units and valid models, shared rules, architecture
-  choices and boundaries. Compare competing policies and caller promises.
+  and boundaries. Reason about atomic state, retries, delivery recovery
+  and mixed-version evolution. Compare policies and caller promises.
 license: MIT
 metadata:
-  version: "0.7.1"
+  version: "1.0.0"
 ---
 
 # Software design
@@ -55,5 +56,16 @@ the caller receive, and what evidence would change the choice?
 Read [Boundaries and knowledge](./guides/08-boundaries-and-knowledge.md) when
 a module exposes policy or storage details. Who owns the decision, and which
 knowledge must callers retain?
+
+## Failure and evolution
+
+Read [Atomic admission](./guides/09-atomic-admission.md) when concurrent
+requests, retries or lost replies put state and identity promises at risk.
+
+Read [Delivery and recovery](./guides/10-delivery-and-recovery.md) when a
+committed operation owes an external effect or pending work may stall.
+
+Read [Evolving under overlap](./guides/11-evolving-under-overlap.md) when
+old and new versions share data and rollback depends on what they can read.
 
 [Version history](./version-history.md)

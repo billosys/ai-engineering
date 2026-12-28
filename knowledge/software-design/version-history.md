@@ -1,5 +1,10 @@
 # Software design version history
 
+## Version 1.0.0 - 2026-12-28
+
+Complete the lessons on atomic admission, delivery recovery and evolution
+with overlapping versions, including retry and rollback limits.
+
 ## Version 0.7.1 - 2026-12-28
 
 Clarify the local worker alternative during WAN outages and link the
