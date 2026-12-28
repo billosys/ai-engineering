@@ -18,7 +18,7 @@ description: |
   Does NOT load domain/tooling skills — load them separately.
 license: MIT
 metadata:
-  version: "3.7.0"
+  version: "3.8.0"
   hermes:
     tags: [ai-engineering, collaboration, methodology, sdlc, code-audit, test-coverage]
     category: meta-skills
@@ -229,7 +229,9 @@ read [Identity and equivalence](../software-design/guides/04-identity-and-equiva
 to trace the caller’s observation and its owner.
 For unit conversions, precision loss or invalid combinations of fields, read
 [Units and valid models](../software-design/guides/05-units-and-valid-models.md)
-to trace the boundary and the invariant it establishes.
+to trace the boundary and the invariant it establishes. For differently named
+implementations or competing policies, read [Finding shared rules](../software-design/guides/06-finding-shared-rules.md)
+to trace effects and ownership before sharing a decision.
 
 ## When to load scientific-methods
 
@@ -519,6 +521,7 @@ work demands:
 | [Names as promises](../software-design/guides/03-names-as-promises.md) | Software design | When behaviour, descriptions, tests and callers may disagree about a function's contract. |
 | [Identity and equivalence](../software-design/guides/04-identity-and-equivalence.md) | Software design | When equal values, repeated events or ordering may require different keys and policies. |
 | [Units and valid models](../software-design/guides/05-units-and-valid-models.md) | Software design | When unit conversion, precision or field combinations affect validity. |
+| [Finding shared rules](../software-design/guides/06-finding-shared-rules.md) | Software design | When differently named code may implement one rule or similar code may serve separate policies. |
 | [Review Method](../code-review/guides/01-review-method.md) | Code review / change assessment | When reviewing a proposed change across functions, modules, libraries, and whole-system effects with real verification evidence. |
 | [GitHub Reviews And Inline Comments](../code-review/guides/02-github-reviews.md) | Code review / GitHub | When preparing revision-pinned GitHub reviews, Files changed inline comments, readable summaries, and authorized publication with read-back verification. |
 | [`guides/01-audit-scope-and-map.md`](../code-auditing/guides/01-audit-scope-and-map.md) | Code audit / scope | When commissioning a diagnosis-only code audit, detecting languages/tools, loading domain skills, and building the audit map. |

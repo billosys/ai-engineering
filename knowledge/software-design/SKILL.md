@@ -1,18 +1,18 @@
 ---
 name: software-design
 description: >-
-  Use when designing or refactoring software. Decide when to extract a
-  function, manage complexity and responsibility, check names against caller
-  contracts, descriptions, docstrings and tests, or model identity, equivalence,
-  units and valid values across consumers.
+  Use when designing or refactoring software. Decide on function extraction,
+  complexity, responsibilities, names, descriptions, docstrings and tests,
+  identity, equality, units and valid models, or whether duplicated rules
+  warrant a shared generalisation. Compare competing policies.
 license: MIT
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Software design
 
-## Which decision are you facing?
+## Local function decisions
 
 When considering extraction, ask what the caller can safely forget after
 naming the block, and what it must still know to call it correctly.
@@ -32,6 +32,8 @@ descriptions, tests or callers may have drifted from a function's behaviour.
 Trace the approved contract and observable effects before deciding what to
 repair.
 
+## Models and shared rules
+
 Read [Identity and equivalence](./guides/04-identity-and-equivalence.md) when
 equal values, repeated events or ordering suggest a shared model. Trace the
 caller’s observation and ownership before choosing a key or abstraction.
@@ -40,5 +42,10 @@ Read [Units and valid models](./guides/05-units-and-valid-models.md) when
 numbers cross unit boundaries, precision can be lost, or individually valid
 fields may form an invalid combination. Trace conversion and confirmation
 before choosing a representation.
+
+Read [Finding shared rules](./guides/06-finding-shared-rules.md) when a policy
+change may affect differently named code, or similar implementations may
+express separate rules. Trace the effects and owners before choosing what to
+share.
 
 [Version history](./version-history.md)

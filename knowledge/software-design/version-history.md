@@ -1,5 +1,10 @@
 # Software design version history
 
+## Version 0.6.0 - 2026-12-28
+
+Add a worked shared-rule discovery lesson on admission, bounded arithmetic,
+separate reporting policies and independent test expectations.
+
 ## Version 0.5.0 - 2026-12-28
 
 Add a worked units and valid-models lesson on bounded durations, precision

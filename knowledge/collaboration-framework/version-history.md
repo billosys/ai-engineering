@@ -1,5 +1,10 @@
 # Collaboration Framework Version History
 
+## Version 3.8.0 - 2026-12-28
+
+Route shared-rule discovery through both composer tables and the focused
+load guidance, and include the lesson in the framework bundle.
+
 ## Version 3.7.0 - 2026-12-28
 
 Route unit, precision and valid-model questions to the new software-design
