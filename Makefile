@@ -209,6 +209,11 @@ CF_FILES := \
 	knowledge/code-auditing/guides/03-scale-aware-auditing.md \
 	knowledge/code-auditing/guides/04-modernization-synthesis.md \
 	knowledge/code-auditing/guides/05-audit-to-hardening-handoff.md \
+	knowledge/code-auditing/guides/06-concepts-and-duplication.md \
+	knowledge/code-auditing/guides/07-complexity-contracts-and-tests.md \
+	knowledge/code-auditing/guides/08-runtime-and-boundary-checks.md \
+	knowledge/code-auditing/examples/01-resume-note-trace.md \
+	knowledge/code-auditing/templates/audit-record.md \
 	knowledge/testing/guides/01-testing-discipline.md \
 	knowledge/testing/guides/02-coverage-hardening.md \
 	knowledge/testing/guides/03-validation-gates.md \

@@ -37,6 +37,9 @@ COLLABORATION_FRAMEWORK_TRANSFORMS = {
 }
 
 COLLABORATION_FRAMEWORK_DEPENDENCY_TRANSFORMS: dict[Path, dict[str, str]] = {
+    Path("knowledge/engineering-methods/guides/04-operational-routing.md"): {
+        "../../collaboration-framework/SKILL.md": "../../../SKILL.md",
+    },
     Path("knowledge/collaboration-framework/guides/04-component-route-table.md"): {
         "../version-history.md": "../../../version-history.md",
         "../SKILL.md": "../../../SKILL.md",

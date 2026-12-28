@@ -71,13 +71,14 @@ framework documents and a packaging surface for installable assistant skills.
   load path. Load `02-coverage-hardening.md` for hard coverage-threshold work
   and `03-validation-gates.md` for repository-native test/lint/format/package
   validation gates. The old `CODE-COVERAGE.md` path is not a live route.
-- **Code-auditing routes:** use
-  `knowledge/code-auditing/guides/01-audit-scope-and-map.md` as the primary
-  diagnosis-only audit load path. Load `02-findings-and-severity.md` for report
-  and finding format, `03-scale-aware-auditing.md` for all-scale review,
-  `04-modernization-synthesis.md` for evidence-backed modernization pressure,
-  and `05-audit-to-hardening-handoff.md` for follow-up testing or hardening
-  work. The old `CODE-AUDIT.md` path is not a live route.
+- **Code-auditing routes:** start or resume at
+  `knowledge/code-auditing/guides/01-audit-scope-and-map.md`. Select
+  `06-concepts-and-duplication.md`, `07-complexity-contracts-and-tests.md` and
+  `08-runtime-and-boundary-checks.md` for applicable passes. Load
+  `02-findings-and-severity.md` for reporting, `03-scale-aware-auditing.md` for
+  scales, `04-modernization-synthesis.md` for synthesis and
+  `05-audit-to-hardening-handoff.md` for follow-up. The old `CODE-AUDIT.md`
+  path is not a live route.
 - **Agent-coordination routes:** use
   `knowledge/agent-coordination/guides/01-when-to-delegate.md` as the primary
   delegation-boundary load path. Load `02-context-packets.md` for self-contained

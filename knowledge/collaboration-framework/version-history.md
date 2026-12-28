@@ -2,6 +2,8 @@
 
 ## Version 3.3.0 - 2026-12-28
 
+Route the expanded audit handbook to concept discovery, local design and runtime checks. Preserve diagnosis and independent verification boundaries.
+
 Route everyday software design and refactoring through engineering-methods
 and the focused table. Include lessons on function decisions, names, identity,
 units, shared rules, architecture, boundaries, admission, delivery and evolution.

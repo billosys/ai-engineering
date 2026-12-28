@@ -56,6 +56,9 @@ The repository currently includes:
   equivalence, units and valid models, shared rules, architecture, boundaries, atomic admission, delivery recovery and mixed-version evolution,
   available standalone and in the
   collaboration framework;
+- the [`code-auditing`](./knowledge/code-auditing/SKILL.md) skill for
+  diagnosis-only audits, progressive guidance, concept discovery and resumable
+  evidence across languages and scales;
 - the [`code-review`](./knowledge/code-review/SKILL.md) framework/operational
   skill for reviewing proposed changes across all scales and system effects,
   with a dedicated GitHub review and inline-comment chapter;

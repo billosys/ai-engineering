@@ -49,7 +49,7 @@ Every package listed below is produced by `make all`, included in
 | `software-design.zip` | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Choosing boundaries and shared policies, and reasoning about state, failure and evolution alongside local function and model decisions. |
 | `testing.zip` | [`knowledge/testing/SKILL.md`](../knowledge/testing/SKILL.md) | Applying testing discipline, coverage hardening, and validation gates. |
 | `code-review.zip` | [`knowledge/code-review/SKILL.md`](../knowledge/code-review/SKILL.md) | Reviewing proposed changes across functions, modules, libraries, and system effects; preparing GitHub reviews and inline comments with verified evidence. |
-| `code-auditing.zip` | [`knowledge/code-auditing/SKILL.md`](../knowledge/code-auditing/SKILL.md) | Commissioning evidence-based diagnosis-only code audits. |
+| `code-auditing.zip` | [`knowledge/code-auditing/SKILL.md`](../knowledge/code-auditing/SKILL.md) | Conducting diagnosis-only audits with progressive guidance, concept discovery, bounded evidence and resumable passes. |
 | `contribution-style.zip` | [`knowledge/contribution-style/SKILL.md`](../knowledge/contribution-style/SKILL.md) | Drafting maintainer-friendly upstream issues, feature requests, doc fixes, and questions. |
 | `agent-coordination.zip` | [`knowledge/agent-coordination/SKILL.md`](../knowledge/agent-coordination/SKILL.md) | Deciding what stays in the main context and what can be delegated to subagents. |
 | `collaboration-framework.zip` | [`knowledge/collaboration-framework/SKILL.md`](../knowledge/collaboration-framework/SKILL.md) | Running sustained planning, implementation, review, and verification work. |

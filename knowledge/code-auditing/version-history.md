@@ -1,5 +1,9 @@
 # Code Auditing Version History
 
+## Version 2.0.0 - 2026-12-28
+
+Replace quota-based, language-restricted passes with progressive source, concept and concern coverage. Teach discovery, falsification, reporting and resumable handoff across scales, with a mixed-language trace and reusable record.
+
 ## Version 1.1.1 - 2026-09-06
 
 Placed the skill version inside entrypoint metadata for compatibility with the skill-creator frontmatter validator.

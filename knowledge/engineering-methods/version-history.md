@@ -2,6 +2,8 @@
 
 ## Version 2.1.0 - 2026-12-28
 
+Route audit passes to selected guidance and the expanded discovery handbook. Repair the bundled composer backlink in operational routing.
+
 Route targeted design reasoning across lifecycle occasions. Carry binding
 choices, compatible recommendations and discriminating checks into prompts and
 the template. Preserve assignment reading, authority and review contracts.
