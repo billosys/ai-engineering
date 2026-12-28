@@ -13,6 +13,7 @@ Use `make help` for the current target list.
 | `make all` | Build every installable skill zip, including the collaboration framework. |
 | `make skills` | Build the installable skill zips except CCDP, including domain/tooling and method skills. |
 | `make collab-framework` | Build `target/skills/collaboration-framework.zip`. |
+| `make software-design` | Build `target/skills/software-design.zip` with the function decomposition lesson. |
 | `make code-review` | Build `target/skills/code-review.zip` with the review method and GitHub chapter. |
 | `make methodology-stewardship` | Build `target/skills/methodology-stewardship.zip`. |
 | `make scientific-methods` | Build `target/skills/scientific-methods.zip`. |
@@ -38,6 +39,9 @@ templates, and examples. `concept-cards.zip` contains the same support shape
 plus its sibling `references/` review material.
 `laboratory-recordkeeping.zip` includes guides, templates, worked examples,
 and the source/adaptation register in `references/`.
+`software-design.zip` contains the entrypoint, history and function
+decomposition lesson. The framework bundles the same lesson with an
+`ENTRYPOINT.md` support copy.
 `code-review.zip` contains its entrypoint, sibling history, review-method guide,
 and GitHub review/inline-comment chapter. These files also ship inside the
 collaboration-framework bundle.

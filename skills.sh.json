@@ -36,7 +36,8 @@
       "title": "Engineering Framework",
       "skills": [
         "collaboration-framework",
-        "code-review"
+        "code-review",
+        "software-design"
       ]
     }
   ]

@@ -1,5 +1,11 @@
 # Collaboration Framework Version History
 
+## Version 3.3.0 - 2026-12-28
+
+Route everyday function design and refactoring to the new software-design
+lesson, and include its entrypoint, history and guide in the framework bundle.
+Preserve the separate review, audit and inquiry routes.
+
 ## Version 3.2.0 - 2026-12-13
 
 Make CDC's active design authorship and CC's independent engineering judgment

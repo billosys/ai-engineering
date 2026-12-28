@@ -50,6 +50,9 @@ The repository currently includes:
   provenance-bearing concept-card extraction, validation, verification,
   reconciliation, relationships, competency questions, and memory-admission
   decisions;
+- the [`software-design`](./knowledge/software-design/SKILL.md) skill for
+  function decomposition and truthful helper contracts, available standalone
+  and in the collaboration framework;
 - the [`code-review`](./knowledge/code-review/SKILL.md) framework/operational
   skill for reviewing proposed changes across all scales and system effects,
   with a dedicated GitHub review and inline-comment chapter;
@@ -90,6 +93,7 @@ make design            # build target/skills/visual-design-system.zip (Markdown 
 make tailwindcss       # build target/skills/tailwindcss.zip
 make deno              # build target/skills/deno-js-linter.zip
 make biome             # build target/skills/biome-js-linter.zip and biome-linter.zip
+make software-design   # build target/skills/software-design.zip
 make code-review       # build target/skills/code-review.zip
 make collab-framework  # build target/skills/collaboration-framework.zip
 make document-extraction  # build target/skills/document-extraction.zip

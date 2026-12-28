@@ -29,7 +29,7 @@ SKILL_ZIP_NAMES := \
 	agent-coordination.zip code-auditing.zip code-review.zip contribution-style.zip \
 	engineering-methods.zip project-management.zip testing.zip work-verification.zip \
 	scientific-methods.zip methodology-stewardship.zip laboratory-recordkeeping.zip \
-	document-extraction.zip concept-cards.zip \
+	document-extraction.zip concept-cards.zip software-design.zip \
 	rust-guidelines.zip fennel-guidelines.zip go-guidelines.zip cpp-guidelines.zip javascript-deno-guidelines.zip \
 	erlang-guidelines.zip cobalt-guidelines.zip visual-design-system.zip \
 	tailwindcss.zip deno-js-linter.zip biome-js-linter.zip biome-linter.zip
@@ -43,12 +43,13 @@ CCDP_STAGE := $(BUILD)/$(CCDP_NAME)
 	ccdp ccdp-package ccdp-package-clean check-ccdp-package \
 	collab-framework collab-framework-clean \
 	agent-coordination code-auditing code-review contribution-style engineering-methods project-management \
-	testing work-verification scientific-methods methodology-stewardship laboratory-recordkeeping document-extraction concept-cards \
+	testing work-verification scientific-methods methodology-stewardship laboratory-recordkeeping document-extraction concept-cards software-design \
 	rust fennel go cpp js erlang cobalt design tailwindcss deno biome
 
 # Every SKILL.md (and the two biome/deno variants) packaged by this Makefile.
 ALL_SKILL_FILES := \
 	knowledge/collaboration-framework/SKILL.md \
+	knowledge/software-design/SKILL.md \
 	knowledge/agent-coordination/SKILL.md \
 	knowledge/code-auditing/SKILL.md \
 	knowledge/code-review/SKILL.md \
@@ -81,6 +82,7 @@ help:
 	@echo "  make collab-framework   -> $(CF_ZIP) (collaboration framework SKILL.md + framework docs)"
 	@echo "  make agent-coordination -> agent-coordination.zip"
 	@echo "  make code-auditing      -> code-auditing.zip"
+	@echo "  make software-design    -> software-design.zip"
 	@echo "  make code-review        -> code-review.zip"
 	@echo "  make contribution-style -> contribution-style.zip"
 	@echo "  make engineering-methods  -> engineering-methods.zip"
@@ -136,6 +138,9 @@ CF_STAGE := $(BUILD)/$(CF_NAME)
 # Explicit (not a docs/ glob) on purpose: the bundle is the skill and its
 # dependencies, and nothing else.
 CF_FILES := \
+	knowledge/software-design/SKILL.md \
+	knowledge/software-design/version-history.md \
+	knowledge/software-design/guides/01-function-decomposition.md \
 	knowledge/agent-coordination/SKILL.md \
 	knowledge/agent-coordination/version-history.md \
 	knowledge/code-auditing/SKILL.md \
@@ -399,17 +404,20 @@ document-extraction:
 concept-cards:
 	$(call pack_component_skill,concept-cards)
 
+software-design:
+	$(call pack_component_skill,software-design)
+
 # ---------------------------------------------------------------------------
 # Aggregates
 # ---------------------------------------------------------------------------
 
 ## skills: build every installable skill zip except collaboration-framework
 skills: agent-coordination code-auditing code-review contribution-style engineering-methods project-management \
-	testing work-verification scientific-methods methodology-stewardship laboratory-recordkeeping document-extraction concept-cards \
+	testing work-verification scientific-methods methodology-stewardship laboratory-recordkeeping document-extraction concept-cards software-design \
 	rust fennel go cpp js erlang cobalt design tailwindcss deno biome
 
 collab-framework agent-coordination code-auditing code-review contribution-style engineering-methods \
-project-management testing work-verification scientific-methods methodology-stewardship laboratory-recordkeeping document-extraction concept-cards \
+project-management testing work-verification scientific-methods methodology-stewardship laboratory-recordkeeping document-extraction concept-cards software-design \
 rust fennel go cpp js erlang \
 cobalt design tailwindcss deno biome: check-skill-version-source
 

@@ -7,6 +7,8 @@ source entrypoint is
 and its supporting material lives under [`knowledge/`](../knowledge/).
 The generated `collaboration-framework.zip` includes the framework composer,
 its framework component routes, including
+[`software-design`](../knowledge/software-design/SKILL.md) for function
+decomposition and helper contracts,
 [`code-review`](../knowledge/code-review/SKILL.md) for proposed-change review and
 GitHub inline comments,
 [`methodology-stewardship`](../knowledge/methodology-stewardship/SKILL.md) for
@@ -23,6 +25,9 @@ Use the collaboration framework when the work needs more than a single answer:
 planning a project, executing a ledgered slice, closing or verifying work,
 reviewing proposed changes, running a code audit, raising test coverage, coordinating subagents, or writing
 an upstream contribution ticket.
+
+For function design or refactoring, use [software-design](../knowledge/software-design/SKILL.md)
+to compare a private helper with local logic and check its effects.
 
 For small, self-contained questions, a domain skill or ordinary repository
 context may be enough. The framework is most valuable when mistakes would
@@ -120,6 +125,7 @@ and [execution rules](../knowledge/project-management/guides/README.md#autonomou
 | Engineering method | [`knowledge/engineering-methods/guides/01-engineering-methodology.md`](../knowledge/engineering-methods/guides/01-engineering-methodology.md) | Knowledge substrate, collaborative posture, and process rigor. |
 | Project management | [`knowledge/project-management/guides/README.md`](../knowledge/project-management/guides/README.md) | Project, arc, slice, planning, close, and bubble-up wayfinder. |
 | Work verification | [`knowledge/work-verification/guides/01-ledger-discipline.md`](../knowledge/work-verification/guides/01-ledger-discipline.md) | Ledger discipline and evidence requirements. |
+| Software design | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Function decomposition and truthful helper contracts. |
 | Code review | [`knowledge/code-review/guides/01-review-method.md`](../knowledge/code-review/guides/01-review-method.md) | Change-focused review at all scales, system effects, applicable domain guidance, real verification, and calibrated findings. |
 | GitHub review publication | [`knowledge/code-review/guides/02-github-reviews.md`](../knowledge/code-review/guides/02-github-reviews.md) | Revision-pinned reviews, Files changed inline comments, publication authority, and verified submission. |
 | Code audit | [`knowledge/code-auditing/guides/01-audit-scope-and-map.md`](../knowledge/code-auditing/guides/01-audit-scope-and-map.md) | Diagnosis-only code audit discipline, with focused guides for findings, scale, modernization, and handoff. |
@@ -138,6 +144,9 @@ the working posture plus routing across planning, verification, audit, testing,
 delegation, and contribution disciplines. It is composite because composition
 is identity-defining: the skill selects, sequences, routes, governs, and
 composes multiple loadable operational components.
+
+`software-design` ships independently and in the framework. Its current
+lesson covers single-use extraction and observable effects.
 
 `methodology-stewardship` ships both as a standalone skill and as a bundled
 framework component. Its entrypoint routes to the retrospective guide; in the

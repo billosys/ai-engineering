@@ -67,6 +67,7 @@ SKILL_PACKAGE_TOPS = set(DOMAIN_BY_PACKAGE) | {
     "engineering-methods",
     "methodology-stewardship",
     "project-management",
+    "software-design",
     "scientific-methods",
     "testing",
     "work-verification",
