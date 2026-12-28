@@ -16,7 +16,7 @@ before marking the obligation complete.
 
 Suppose the recipient accepts the notification and the relay crashes before
 recording the acknowledgement. On restart it sees pending work and sends
-again. Admission remains committed. Repeating admission would risk adding a
+again. Admission remains committed. Starting a new admission under a fresh ID would risk adding a
 load. The outbox by itself cannot prove that an external effect occurred
 exactly once.
 
