@@ -67,6 +67,11 @@ The repository currently includes:
 - the Composite Cognition Dispatch Protocol under
   [`protocols/ccdp/`](./protocols/ccdp/).
 
+Engineering-methods routes ordinary design choices to the relevant software-design
+lessons throughout development, including review, audit diagnosis and follow-up. The
+framework includes those lessons, and standalone consumers can use a resolved
+sibling or source/framework copy.
+
 For implementation handoffs, engineering-methods provides
 [From Slice to Implementation Prompt](./knowledge/engineering-methods/guides/07-implementation-prompt-authoring.md)
 and a [CC prompt template](./knowledge/engineering-methods/templates/cc-implementation-prompt.md),

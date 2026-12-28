@@ -80,6 +80,24 @@ explain the consequence of divergence. Existing practice is not proof of
 correctness, and an intentional improvement need not mimic a bad convention.
 Avoid classifying taste as a system defect.
 
+## Apply Design Reasoning To The Change
+
+Select the software-design chapter that fits the question. Trace the invariant,
+policy supplier, owner, effects and alternate callers at the base and proposed
+revisions. Compare a credible alternative before promoting a smell to a
+finding. A local helper may preserve a cohesive decision. A shared comparison
+can still leave reserve policy with two callers.
+
+For example, a planner may pass reserve two while an unchanged importer passes
+zero. At ceiling 10 and occupancy 8, request one must reject through both
+new-admission paths without a write. Inspect the callers and their policy
+suppliers before attributing the failure. A change may introduce harm, expose
+an existing weakness, leave inherited debt untouched, or preserve intentional
+variation. A historical importer may correctly retain the load at occupancy 9.
+Use the actual contract and evidence to distinguish these cases. Describe the
+correction direction and escalate changes to binding promises. Implement fixes
+only with separate authorization.
+
 ## Trace System Effects Through Failure And Recovery
 
 Walk the important paths end to end: normal input, boundary input, empty input,

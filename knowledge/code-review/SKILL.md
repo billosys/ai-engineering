@@ -7,7 +7,7 @@ description: |
   use code-auditing for repository-wide audits.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   hermes:
     tags: [ai-engineering, code-review, pull-requests, systems-analysis, verification]
     category: meta-skills
@@ -33,6 +33,15 @@ specific to the change and its affected contracts.
   scales, verification, and writing the assessment.
 - For GitHub, also read [GitHub Reviews And Inline Comments](./guides/02-github-reviews.md)
   before preparing or publishing a review.
+
+For substantive design choices in a change, select the relevant
+[software-design](../software-design/SKILL.md) lesson and trace the before/after
+promise and alternate callers. Check the installed catalog and linked
+entrypoint's existence before reading. If absent, use a resolvable source
+checkout or framework copy when available. Otherwise disclose the gap and obtain
+the guidance before claiming a guideline-grounded assessment.
+The Review Method applies the lesson to the change without requiring a
+repository-wide audit.
 
 ## Working Contract
 

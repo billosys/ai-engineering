@@ -18,7 +18,7 @@ description: |
   Does NOT load domain/tooling skills — load them separately.
 license: MIT
 metadata:
-  version: "3.10.0"
+  version: "3.3.0"
   hermes:
     tags: [ai-engineering, collaboration, methodology, sdlc, code-audit, test-coverage]
     category: meta-skills
@@ -214,6 +214,15 @@ applies:
 
 It is **not** the skill for a quick factual lookup or casual conversation, and
 it does **not** carry domain knowledge — see *What this skill does not load*.
+
+## Design during ordinary software work
+
+Engineering-methods owns the [lifecycle occasions](../engineering-methods/guides/03-process-rigour.md#design-throughout-development).
+Use them during exploration, development, assignment, implementation, rework,
+review, and audit diagnosis and follow-up when a substantive choice arises.
+Select a targeted software-design lesson, compare alternatives and trace the
+caller promise, owner and effect. Audit diagnosis remains separate from repair
+planning. Local questions need no project or audit ritual.
 
 ## When to load software-design
 

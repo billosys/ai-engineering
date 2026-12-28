@@ -61,6 +61,30 @@ Each step catches errors at a different altitude. Research catches framing error
 
 Skipping a step does not just forgo its value; it routes errors of that altitude further downstream, where they are much more expensive to find.
 
+### Design throughout development
+
+When a substantive choice arises, select the relevant software-design lesson.
+Use the occasion to ask which promise, owner, alternative and observation matter. A local question can stay
+local. The links below are selection cues. Load the chapters the choice needs,
+alongside any required assignment reading.
+
+| Occasion | Apply the reasoning | Check the consequence |
+|---|---|---|
+| Brainstorming | Compare distinct models against the same example and constraints. For competing system shapes, see [Choosing a shape](../../software-design/guides/07-choosing-a-shape.md). | Find an example that distinguishes the alternatives before choosing. |
+| Initial development | Name the concept, invariant, owner and boundaries before choosing representation. For precision or invalid combinations see [Units and valid models](../../software-design/guides/05-units-and-valid-models.md); for policy ownership see [Boundaries and knowledge](../../software-design/guides/08-boundaries-and-knowledge.md). | Ask what a caller can safely assume and which operation maintains it. |
+| Planning and assignment | Select the relevant design and language lessons before settling the recipe. For apparently similar policies see [Finding shared rules](../../software-design/guides/06-finding-shared-rules.md). | State binding promises, a recommended shape, discretion and a discriminating check in the prompt. |
+| Implementation and self-review | Trace effects, names and callers against the recommendation. For mixed effects see [Complexity and responsibility](../../software-design/guides/02-complexity-and-responsibility.md); for name drift see [Names as promises](../../software-design/guides/03-names-as-promises.md). | Exercise the promised result and state changes. Escalate a changed binding premise before coding. |
+| Rework and refactoring | Recover the contract and compare local logic with extraction. For a helper used once see [Function decomposition](../../software-design/guides/01-function-decomposition.md). | Check what remains observable and what deliberately changes across callers. |
+| Peer review and corrections | Trace before and after contracts and alternate callers. For repeated events see [Identity and equivalence](../../software-design/guides/04-identity-and-equivalence.md). | Distinguish introduced harm, newly exposed weakness, inherited debt and intentional variation. |
+| Audit and follow-up | Select lessons while tracing concepts, policies and effects. For concurrent admission or retries see [Atomic admission](../../software-design/guides/09-atomic-admission.md); for external effects see [Delivery and recovery](../../software-design/guides/10-delivery-and-recovery.md); for mixed versions see [Evolving under overlap](../../software-design/guides/11-evolving-under-overlap.md). | Keep diagnosis separate from fixes. Reapply design reasoning when planning repair. Promote a suspicion only with evidence of the consequence. |
+
+For example, a shared capacity comparison leaves reserve selection with each
+caller. Trace the planner and importer to their writes and policy suppliers.
+If both admit new loads, one owner can supply the reserve and decide admission.
+At ceiling 10 and occupancy 8 with reserve 2, requesting 1 must reject without
+a write through either path. Reset to occupancy 7 before each positive probe.
+An archive reporting historical loads has a different promise.
+
 ### Ledger discipline
 
 A running record of decisions: what, when, why, by whom. The ledger prevents re-litigation of settled questions, makes drift visible (the doc said X in an early arc; we are now doing Y — was that a conscious change or an unconscious one?), and allows handoffs between humans and across sessions without destroying context.

@@ -101,6 +101,15 @@ the author actually read and applied, with project-specific reasoning:
 | --- | --- | --- |
 | <source> | <applied rule; exception if justified> | <implementation/test> |
 
+Where a substantive design choice arises, select the relevant software-design
+lessons for this project. Carry the caller promise, policy owner and effects
+into the assignment. Compare a credible alternative and identify the binding
+decision, recommended shape, local discretion and a check that distinguishes
+the alternatives. If a changed premise alters the promise, seek the existing
+decision owner's resolution before coding. See the
+[worked depot fragment](../guides/07-implementation-prompt-authoring.md#worked-fragment-depot-admission)
+for one example of this reasoning.
+
 ## Design decisions and implementation contract
 
 Label binding decisions, recommended shapes and local discretion. Give the

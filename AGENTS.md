@@ -182,6 +182,9 @@ existing nonconforming files are evidence, not exceptions to this contract.
   and micro for compatible corrections or clarifications. Reset lower
   components when incrementing a higher one. Use judgment about significance
   and grouping; no rigid per-edit or per-commit bump cadence is required.
+  Group unpublished changes into the next appropriate version from the public
+  baseline. Update that candidate entry as work develops, keeping private
+  milestones in Git and planning records.
 - **Establish ownership before editing:** identify the owning skill entrypoint
   and sibling history. Existing `SKILL-*.md` variants are skills too; sharing
   a source directory or shipping inside a composite does not exempt them.

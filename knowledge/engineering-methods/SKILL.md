@@ -8,7 +8,7 @@ description: |
   review finding into a detailed, domain-guided CC implementation prompt.
 license: MIT
 metadata:
-  version: "2.0.1"
+  version: "2.1.0"
   hermes:
     tags: [ai-engineering, methodology, sdlc, knowledge-substrate]
     category: meta-skills
@@ -60,6 +60,18 @@ load required text completely, execute author-scoped structured-data queries,
 recover truncated output and record each kind of coverage separately. Produce
 a source-cited contract readback before dependent edits. Reading
 attestation does not prove comprehension or replace independent review.
+
+Use [Design throughout development](./guides/03-process-rigour.md#design-throughout-development)
+for substantive choices during exploration, construction, assignment,
+implementation, rework, review, and audit diagnosis and follow-up. Select the
+relevant [software-design](../software-design/SKILL.md) lesson before deciding
+which alternative preserves the caller's promise. A local question needs no
+project ritual.
+
+Check the installed catalog and the linked entrypoint's existence before reading.
+If absent, use a resolvable source checkout or framework copy when available.
+Otherwise disclose the uncovered guidance and obtain it before claiming
+guideline-grounded completion.
 
 Read the guides:
 

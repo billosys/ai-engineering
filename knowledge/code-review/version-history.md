@@ -1,5 +1,11 @@
 # Code Review Version History
 
+## Version 1.1.0 - 2026-12-28
+
+Apply targeted design lessons to before/after contracts and alternate callers.
+Distinguish introduced harm, newly exposed weaknesses, inherited debt and
+intentional variation. Document standalone discovery and missing guidance.
+
 ## Version 1.0.0 - 2026-10-29
 
 Introduce change-focused code review with collaboration-framework and supported

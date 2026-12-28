@@ -1,5 +1,11 @@
 # Engineering Methods Version History
 
+## Version 2.1.0 - 2026-12-28
+
+Route targeted design reasoning across lifecycle occasions. Carry binding
+choices, compatible recommendations and discriminating checks into prompts and
+the template. Preserve assignment reading, authority and review contracts.
+
 ## Version 2.0.1 - 2026-12-13
 
 Clarify CDC's active design authorship and CC's freedom to improve a recommended

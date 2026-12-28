@@ -480,6 +480,45 @@ proof explicit rather than inventing receipts or describing unrun checks as
 complete. Use the existing evidence and closing records, not a new reporting
 layer.
 
+## Worked fragment: depot admission
+
+This is an illustrative assignment fragment, not compiled code or an executed
+test. Apply [Finding shared rules](../../software-design/guides/06-finding-shared-rules.md)
+and [Boundaries and knowledge](../../software-design/guides/08-boundaries-and-knowledge.md)
+before selecting the recipe.
+
+**Binding decision.** The planner and importer both admit new loads to the same
+vehicle. The admission owner obtains capacity, occupancy and reserve together.
+At ceiling 10, occupancy 8 and reserve 2, a request for 1 rejects on both
+paths without writing. Preserve the planner's FULL and importer's capacity error.
+
+**Rejected approach.** A shared `fits(ceiling, occupied, reserve, request)`
+looks attractive and can pass arithmetic tests. Each caller still chooses the
+reserve, so the importer could supply zero. This violates the ownership decision.
+
+**Recommendation and discretion.** Have the owner obtain state and policy and
+use a private pure `fits` helper within that operation. The adapters supply
+vehicle identity and measured request only. CC may instead keep the comparison
+as one local expression if inspection shows a single use and clearer validation
+order. Both shapes retain the same owner and public effects. Explain the choice
+from the actual callers. An owned atomic storage operation can serve the same
+promise where the existing storage contract requires it.
+
+**Prompt fragment.** Trace `plan_load` and `Manifest.new` through their
+writes. Route both through the owner using vehicle identity and measured slots.
+Check each path from the same initial state. At 10/8 with reserve 2, expect
+FULL or the capacity error and zero writes. Reset to 10/7 before each probe
+and expect one recorded load. Derive expectations from the policy, independently
+of the production helper. This sequential example makes no concurrency claim.
+
+**Changed premise.** If the importer records historical loads, it must retain
+a load at occupancy 9 even when new admission would reject it. If the approved
+assignment bound both paths to new admission, raise the changed premise to CDC
+before coding. After the existing decision owner amends the contract, keep
+historical reporting separate from admission. A mode flag would conceal the
+different promises. A reviewer should inspect actual callers and policy
+suppliers before treating resemblance as a defect.
+
 ## Worked fragment: registration without repeated side effects
 
 Illustrative Rust assignment fragment, not a complete prompt or compiled code.

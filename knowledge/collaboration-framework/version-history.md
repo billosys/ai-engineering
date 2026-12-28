@@ -1,46 +1,11 @@
 # Collaboration Framework Version History
 
-## Version 3.10.0 - 2026-12-28
-
-Route atomic admission, delivery recovery and overlapping-version evolution
-through the composer and focused table, including the lessons in the bundle.
-
-## Version 3.9.0 - 2026-12-28
-
-Route architecture choices and boundary ownership through both composer
-tables and focused guidance. Include the lessons in the framework bundle.
-
-## Version 3.8.0 - 2026-12-28
-
-Route shared-rule discovery through both composer tables and the focused
-load guidance, and include the lesson in the framework bundle.
-
-## Version 3.7.0 - 2026-12-28
-
-Route unit, precision and valid-model questions to the new software-design
-lesson in both composer tables and include it in the framework package.
-
-## Version 3.6.0 - 2026-12-28
-
-Route identity and equivalence questions through both composer tables and
-the focused load guidance. Include the lesson in the framework package.
-
-## Version 3.5.0 - 2026-12-28
-
-Route contract-drift questions to the new names lesson in both composer
-surfaces and include it in the framework bundle.
-
-## Version 3.4.0 - 2026-12-28
-
-Route function complexity and responsibility questions to the new
-software-design lesson. Include the guide in the framework bundle and
-preserve the decomposition, review and audit routes.
-
 ## Version 3.3.0 - 2026-12-28
 
-Route everyday function design and refactoring to the new software-design
-lesson, and include its entrypoint, history and guide in the framework bundle.
-Preserve the separate review, audit and inquiry routes.
+Route everyday software design and refactoring through engineering-methods
+and the focused table. Include lessons on function decisions, names, identity,
+units, shared rules, architecture, boundaries, admission, delivery and evolution.
+Preserve distinct review, audit and testing routes and package the design skill.
 
 ## Version 3.2.0 - 2026-12-13
 

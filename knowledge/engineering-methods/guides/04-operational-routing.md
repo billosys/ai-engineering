@@ -38,6 +38,7 @@ These disciplines are where the Supplement's posture meets the methodology's cra
 | Need | Start with | Then load |
 |---|---|---|
 | Establish the working relationship and quality floor | [`../../collaboration-framework/SKILL.md`](../../collaboration-framework/SKILL.md) | The posture guides under `../../collaboration-framework/guides/`. |
+| Make a substantive software design choice in ordinary work | [Design throughout development](./03-process-rigour.md#design-throughout-development) | Select the relevant software-design chapter for the occasion, including audit and repair planning. |
 | Plan or close a project, arc, or slice | [`../../project-management/guides/README.md`](../../project-management/guides/README.md) | The project-management guide-set README and required load-set wayfinder. |
 | Author or review an initial or corrective CC implementation prompt | [From Slice to Implementation Prompt](./07-implementation-prompt-authoring.md) | Relevant domain guides, actual source and tests, then the [authoring template](../templates/cc-implementation-prompt.md). |
 | Analyze collaboration difficulties and closing retrospectives | [Methodology stewardship](../../methodology-stewardship/guides/01-retrospectives-and-follow-through.md) | Actual prompts, returns, reviews and prior recommendations; scientific-methods for a controlled trial. |
@@ -46,5 +47,12 @@ These disciplines are where the Supplement's posture meets the methodology's cra
 | Raise or defend testing and validation coverage | [`../../testing/guides/01-testing-discipline.md`](../../testing/guides/01-testing-discipline.md) | Project-local test tooling, coverage-hardening guidance, validation gates, and relevant domain/tooling skills. |
 | Decide whether to delegate lookup work | [`../../agent-coordination/guides/01-when-to-delegate.md`](../../agent-coordination/guides/01-when-to-delegate.md) | Then load context-packet, result-integration, or anti-pattern guidance as needed. |
 | Draft an upstream issue, PR note, or contribution ticket | [`../../contribution-style/guides/01-contribution-style.md`](../../contribution-style/guides/01-contribution-style.md) | Then load [`../../contribution-style/guides/02-upstream-ticket-workflow.md`](../../contribution-style/guides/02-upstream-ticket-workflow.md) for draft, filing, and line-reference mechanics, and [`../../contribution-style/templates/CONTRIBUTION-TICKET.md`](../../contribution-style/templates/CONTRIBUTION-TICKET.md) for the reusable ticket shape. |
+
+Use the chapter links in [Design throughout development](./03-process-rigour.md#design-throughout-development)
+to select guidance for the actual task. Check the installed catalog and linked
+files before reading. If absent, use a resolvable source checkout or framework
+copy when available. Otherwise disclose the gap and obtain the guidance before
+claiming a guideline-grounded design result. Local reasoning can still proceed
+within the available evidence.
 
 Operational routing is part of the method: select the narrow component that owns the work, keep the posture guide set in scope when judgment or collaboration pressure matters, and do not let routing become a substitute for evidence.
