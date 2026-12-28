@@ -70,3 +70,15 @@ missing the public failure. Prefer real public paths and exact observations.
 Use properties such as partitioning starts across adjacent nonempty blocks,
 then check a concrete boundary independently. A property that both versions
 share can still miss the wrong policy. State what each check cannot establish.
+
+Compare names promising all fields, validation or a round trip with the
+actual fixture and asserted population. Which fields are absent or never
+compared? A test named "all settings round trip" that sets only the size
+cannot establish that the label survives. Set a nondefault label and compare
+it after decoding, or name the test for its subset. Follow the public path
+and check its documented promise before calling a gap a defect.
+
+When two public representations differ, identify the consumer and the
+promised shape. A display name and a structured wire value may legitimately
+differ. Show a concrete consumer failure or broken promise before reporting
+the difference as a finding.

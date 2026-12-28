@@ -9,6 +9,9 @@ and the focused table. Include lessons on function decisions, names, identity,
 units, shared rules, architecture, boundaries, admission, delivery and evolution.
 Preserve distinct review, audit and testing routes and package the design skill.
 
+Clarify the audit route for public-path recognition, competing calculations
+and test promises while retaining legitimate variation.
+
 ## Version 3.2.0 - 2026-12-13
 
 Make CDC's active design authorship and CC's independent engineering judgment
