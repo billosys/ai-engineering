@@ -18,7 +18,7 @@ description: |
   Does NOT load domain/tooling skills — load them separately.
 license: MIT
 metadata:
-  version: "3.4.0"
+  version: "3.5.0"
   hermes:
     tags: [ai-engineering, collaboration, methodology, sdlc, code-audit, test-coverage]
     category: meta-skills
@@ -221,7 +221,10 @@ For function design or refactoring, including a block with only one caller,
 load [software-design](../software-design/SKILL.md). Its lessons compare
 private helpers with local logic and examine complexity in branches, flags
 and responsibilities through observable effects.
-A design question alone does not require a code audit.
+For a changed name, description or behaviour, read
+[Names as promises](../software-design/guides/03-names-as-promises.md) to trace
+contract drift through tests and callers. A design question alone does not
+require a code audit.
 
 ## When to load scientific-methods
 
@@ -508,6 +511,7 @@ work demands:
 | [`templates/LEDGER-DISCIPLINE.md`](../work-verification/templates/LEDGER-DISCIPLINE.md) | Verification support asset | When a project needs the complete pre-split protocol in one file or copyable slice/arc/project ledger tables. Prefer the focused guides for selective loading. |
 | [Function decomposition](../software-design/guides/01-function-decomposition.md) | Software design | When deciding whether a private helper makes a single caller easier to understand and use. |
 | [Complexity and responsibility](../software-design/guides/02-complexity-and-responsibility.md) | Software design | When interacting flags, branches or local state obscure effects and responsibilities. |
+| [Names as promises](../software-design/guides/03-names-as-promises.md) | Software design | When behaviour, descriptions, tests and callers may disagree about a function's contract. |
 | [Review Method](../code-review/guides/01-review-method.md) | Code review / change assessment | When reviewing a proposed change across functions, modules, libraries, and whole-system effects with real verification evidence. |
 | [GitHub Reviews And Inline Comments](../code-review/guides/02-github-reviews.md) | Code review / GitHub | When preparing revision-pinned GitHub reviews, Files changed inline comments, readable summaries, and authorized publication with read-back verification. |
 | [`guides/01-audit-scope-and-map.md`](../code-auditing/guides/01-audit-scope-and-map.md) | Code audit / scope | When commissioning a diagnosis-only code audit, detecting languages/tools, loading domain skills, and building the audit map. |

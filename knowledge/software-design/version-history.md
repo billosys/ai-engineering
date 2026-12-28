@@ -1,5 +1,11 @@
 # Software design version history
 
+## Version 0.3.0 - 2026-12-28
+
+Add a worked contract-drift lesson on stable order, duplicate winners, caller
+priority and hidden filesystem effects. Compare restoration, authorised
+migration and presentation-only sorting.
+
 ## Version 0.2.0 - 2026-12-28
 
 Add a worked publishing contract and bounded reader to explain interacting

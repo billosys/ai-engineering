@@ -5,9 +5,10 @@ description: >-
   should become a function, especially when it has only one caller. Compare
   the caller's understanding, the helper's contract and observable effects.
   Evaluate interacting flags, local state and responsibilities when judging complexity.
+  Trace stale names, docstrings and tests against behaviour and caller contracts.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Software design
@@ -24,5 +25,10 @@ Read [Complexity and responsibility](./guides/02-complexity-and-responsibility.m
 when branches, flags or mixed effects make a function hard to reason about.
 Compare guards, explicit operations and private helpers with keeping a
 cohesive reader together.
+
+Read [Names as promises](./guides/03-names-as-promises.md) when names,
+descriptions, tests or callers may have drifted from a function's behaviour.
+Trace the approved contract and observable effects before deciding what to
+repair.
 
 [Version history](./version-history.md)

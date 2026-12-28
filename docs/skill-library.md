@@ -46,7 +46,7 @@ Every package listed below is produced by `make all`, included in
 | Skill package | Source entrypoint | Use when |
 |---|---|---|
 | `engineering-methods.zip` | [`knowledge/engineering-methods/SKILL.md`](../knowledge/engineering-methods/SKILL.md) | Designing LLM-assisted engineering work and turning approved slices into source-grounded, domain-guided implementation prompts. |
-| `software-design.zip` | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Deciding when to extract a helper or keep complex function logic together, with worked effect and responsibility checks. |
+| `software-design.zip` | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Deciding when to extract a helper, keep complex logic together, or repair names and contracts after behaviour changes. |
 | `testing.zip` | [`knowledge/testing/SKILL.md`](../knowledge/testing/SKILL.md) | Applying testing discipline, coverage hardening, and validation gates. |
 | `code-review.zip` | [`knowledge/code-review/SKILL.md`](../knowledge/code-review/SKILL.md) | Reviewing proposed changes across functions, modules, libraries, and system effects; preparing GitHub reviews and inline comments with verified evidence. |
 | `code-auditing.zip` | [`knowledge/code-auditing/SKILL.md`](../knowledge/code-auditing/SKILL.md) | Commissioning evidence-based diagnosis-only code audits. |
@@ -67,7 +67,7 @@ Every package listed below is produced by `make all`, included in
 
 | Skill package | Source entrypoint | Use when |
 |---|---|---|
-| `software-design.zip` | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Comparing local logic and private helpers, and tracing interacting flags, effects and cohesive function state. |
+| `software-design.zip` | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Comparing local logic and private helpers, interacting effects, and name or contract drift through callers. |
 | `code-review.zip` | [`knowledge/code-review/SKILL.md`](../knowledge/code-review/SKILL.md) | Reviewing proposed changes across functions, modules, libraries, and system effects; preparing GitHub reviews and inline comments with verified evidence. |
 | `collaboration-framework.zip` | [`knowledge/collaboration-framework/SKILL.md`](../knowledge/collaboration-framework/SKILL.md) | Structuring long-lived inquiry, implementation, review, and verification work. |
 | `methodology-stewardship.zip` | [`knowledge/methodology-stewardship/SKILL.md`](../knowledge/methodology-stewardship/SKILL.md) | Analyzing collaboration difficulties and successes across slices, arcs, and projects; tracking recommendations and their outcomes. |

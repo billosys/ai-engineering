@@ -126,7 +126,7 @@ and [execution rules](../knowledge/project-management/guides/README.md#autonomou
 | Engineering method | [`knowledge/engineering-methods/guides/01-engineering-methodology.md`](../knowledge/engineering-methods/guides/01-engineering-methodology.md) | Knowledge substrate, collaborative posture, and process rigor. |
 | Project management | [`knowledge/project-management/guides/README.md`](../knowledge/project-management/guides/README.md) | Project, arc, slice, planning, close, and bubble-up wayfinder. |
 | Work verification | [`knowledge/work-verification/guides/01-ledger-discipline.md`](../knowledge/work-verification/guides/01-ledger-discipline.md) | Ledger discipline and evidence requirements. |
-| Software design | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Function decomposition, complexity and responsibility, with observable effect contracts. |
+| Software design | [`knowledge/software-design/SKILL.md`](../knowledge/software-design/SKILL.md) | Function decomposition, complexity, responsibility and names as promises, with observable effect contracts. |
 | Code review | [`knowledge/code-review/guides/01-review-method.md`](../knowledge/code-review/guides/01-review-method.md) | Change-focused review at all scales, system effects, applicable domain guidance, real verification, and calibrated findings. |
 | GitHub review publication | [`knowledge/code-review/guides/02-github-reviews.md`](../knowledge/code-review/guides/02-github-reviews.md) | Revision-pinned reviews, Files changed inline comments, publication authority, and verified submission. |
 | Code audit | [`knowledge/code-auditing/guides/01-audit-scope-and-map.md`](../knowledge/code-auditing/guides/01-audit-scope-and-map.md) | Diagnosis-only code audit discipline, with focused guides for findings, scale, modernization, and handoff. |
@@ -147,7 +147,7 @@ is identity-defining: the skill selects, sequences, routes, governs, and
 composes multiple loadable operational components.
 
 `software-design` ships independently and in the framework. Its current
-lessons cover single-use extraction, complexity, responsibility and observable effects.
+lessons cover single-use extraction, complexity, responsibility, observable effects and contract drift.
 
 `methodology-stewardship` ships both as a standalone skill and as a bundled
 framework component. Its entrypoint routes to the retrospective guide; in the

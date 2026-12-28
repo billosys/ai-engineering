@@ -142,6 +142,7 @@ CF_FILES := \
 	knowledge/software-design/version-history.md \
 	knowledge/software-design/guides/01-function-decomposition.md \
 	knowledge/software-design/guides/02-complexity-and-responsibility.md \
+	knowledge/software-design/guides/03-names-as-promises.md \
 	knowledge/agent-coordination/SKILL.md \
 	knowledge/agent-coordination/version-history.md \
 	knowledge/code-auditing/SKILL.md \

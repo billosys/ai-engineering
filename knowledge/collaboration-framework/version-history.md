@@ -1,5 +1,10 @@
 # Collaboration Framework Version History
 
+## Version 3.5.0 - 2026-12-28
+
+Route contract-drift questions to the new names lesson in both composer
+surfaces and include it in the framework bundle.
+
 ## Version 3.4.0 - 2026-12-28
 
 Route function complexity and responsibility questions to the new

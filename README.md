@@ -52,7 +52,7 @@ The repository currently includes:
   decisions;
 - the [`software-design`](./knowledge/software-design/SKILL.md) skill for
   function decomposition, complexity and responsibility, including truthful
-  helper contracts and interacting effects, available standalone and in the
+  helper contracts, interacting effects and names as promises, available standalone and in the
   collaboration framework;
 - the [`code-review`](./knowledge/code-review/SKILL.md) framework/operational
   skill for reviewing proposed changes across all scales and system effects,
